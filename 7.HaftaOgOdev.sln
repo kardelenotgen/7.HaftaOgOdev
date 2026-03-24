@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "7.HaftaOgOdev", "7.HaftaOgOdev\7.HaftaOgOdev.csproj", "{ED52C8E4-E6B0-4C6D-975B-6415CD9256E0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED52C8E4-E6B0-4C6D-975B-6415CD9256E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED52C8E4-E6B0-4C6D-975B-6415CD9256E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED52C8E4-E6B0-4C6D-975B-6415CD9256E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED52C8E4-E6B0-4C6D-975B-6415CD9256E0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {45F771C1-453B-4C93-92F4-0072E48E50DC}
+	EndGlobalSection
+EndGlobal
